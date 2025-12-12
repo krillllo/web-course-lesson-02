@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакты Астафьева Кирилла Андреевича">
+  <meta name="author" content="Астафьев Кирилл Андреевич">
+  <title>Астафьев Кирилл Андреевич — Контакты</title>
+</head>
+<body>
+
+  <header>
+    <nav aria-label="Хлебные крошки">
+      <ol>
+        <li><a href="index.html">Главная</a></li>
+        <li aria-current="page">Контакты</li>
+      </ol>
+    </nav>
+    <nav aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О себе</a></li>
+        <li><a href="hobbies.html">Увлечения</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="contacts.html" class="active">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Контакты</h1>
+
+    <section>
+      <h2>Форма обратной связи</h2>
+      <form>
+        <div>
+          <label for="name">Ваше имя:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="subject">Тема:</label>
+          <select id="subject" name="subject">
+            <option>Общий вопрос</option>
+            <option>Предложение о работе</option>
+            <option>Сотрудничество</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Сообщение:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Способы связи</h2>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:kirast.2005@gmail.com">kirast.2005@gmail.com</a></li>
+        <li><strong>Telegram:</strong> <a href="https://t.me/Krillllo">@Krillllo</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/Krillllo">github.com/Krillllo</a></li>
+        <li><strong>Телефон:</strong> <a href="tel:+79935815010">+7 993 581 5010</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Карта</h2>
+      <p>Я живу и учусь в Ярославле. Вот где находится мой университет:</p>
+      <img src="KARTA.jpg" alt="Карта Ярославля с отметкой главного корпуса ЯрГУ" width="600">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Астафьев Кирилл Андреевич. Все права защищены.</p>
+  </footer>
+
+</body>
+</html>
